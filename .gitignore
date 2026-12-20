@@ -1,0 +1,3 @@
+data/*.backup.json
+data/last_run.log
+__pycache__/

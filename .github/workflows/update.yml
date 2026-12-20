@@ -1,0 +1,60 @@
+name: 每日更新機票
+
+on:
+  schedule:
+    - cron: "0 4 * * *"   # UTC 04:00 = 台北 12:00（GitHub 排程可能延遲幾分鐘到一小時）
+  workflow_dispatch:       # 可在 Actions 頁面手動執行
+  push:
+    branches: [main]       # 改程式或網頁時重新部署（不抓價）
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 抓價
+        env:
+          TP_TOKEN: ${{ secrets.TP_TOKEN }}
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: python fetch_deals.py
+      - name: 存回資料
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "更新機票資料 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          git push
+
+  deploy:
+    needs: fetch
+    if: always() && (needs.fetch.result == 'success' || needs.fetch.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: 準備網頁
+        run: mkdir site && cp index.html site/ && mkdir site/data && cp data/deals.js data/deals.json site/data/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4
