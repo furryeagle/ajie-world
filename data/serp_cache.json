@@ -205,5 +205,44 @@
   "level": null,
   "t": "2026-12-21T19:21:24.151397+08:00",
   "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI3LTAxLTAxKABqBwgBEgNSTVFyBwgBEgNIQU4aIBIKMjAyNy0wMS0wNCgAagcIARIDSEFOcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
+ },
+ "RMQ|DAD|2027-01-01|2027-01-04": {
+  "o": "RMQ",
+  "d": "DAD",
+  "dep": "2027-01-01",
+  "ret": "2027-01-04",
+  "price": null,
+  "airline": "",
+  "typical": null,
+  "level": null,
+  "t": "2026-12-22T18:54:36.312418+08:00",
+  "link": ""
+ },
+ "RMQ|PVG|2027-01-01|2027-01-04": {
+  "o": "RMQ",
+  "d": "PVG",
+  "dep": "2027-01-01",
+  "ret": "2027-01-04",
+  "price": null,
+  "airline": "",
+  "typical": null,
+  "level": null,
+  "t": "2026-12-22T18:54:46.493973+08:00",
+  "link": ""
+ },
+ "RMQ|HKG|2027-01-15|2027-01-18": {
+  "o": "RMQ",
+  "d": "HKG",
+  "dep": "2027-01-15",
+  "ret": "2027-01-18",
+  "price": 4427,
+  "airline": "香港快運航空",
+  "typical": [
+   4100,
+   5300
+  ],
+  "level": "typical",
+  "t": "2026-12-22T18:54:48.434070+08:00",
+  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI3LTAxLTE1KABqBwgBEgNSTVFyBwgBEgNIS0caIBIKMjAyNy0wMS0xOCgAagcIARIDSEtHcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
  }
 }
