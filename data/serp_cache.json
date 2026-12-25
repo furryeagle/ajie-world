@@ -1,88 +1,4 @@
 {
- "RMQ|HKG|2026-12-25|2026-12-28": {
-  "o": "RMQ",
-  "d": "HKG",
-  "dep": "2026-12-25",
-  "ret": "2026-12-28",
-  "price": 8562,
-  "airline": "香港快運航空",
-  "typical": [
-   4400,
-   6200
-  ],
-  "level": "high",
-  "t": "2026-12-17T00:38:44.939864+08:00",
-  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI2LTEyLTI1KABqBwgBEgNSTVFyBwgBEgNIS0caIBIKMjAyNi0xMi0yOCgAagcIARIDSEtHcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
- },
- "RMQ|MFM|2026-12-25|2026-12-28": {
-  "o": "RMQ",
-  "d": "MFM",
-  "dep": "2026-12-25",
-  "ret": "2026-12-28",
-  "price": 13454,
-  "airline": "星宇航空",
-  "typical": [
-   8000,
-   14000
-  ],
-  "level": "typical",
-  "t": "2026-12-17T00:38:46.770078+08:00",
-  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI2LTEyLTI1KABqBwgBEgNSTVFyBwgBEgNNRk0aIBIKMjAyNi0xMi0yOCgAagcIARIDTUZNcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
- },
- "RMQ|NRT|2026-12-25|2026-12-28": {
-  "o": "RMQ",
-  "d": "NRT",
-  "dep": "2026-12-25",
-  "ret": "2026-12-28",
-  "price": null,
-  "airline": "",
-  "typical": null,
-  "level": null,
-  "t": "2026-12-17T00:41:38.463125+08:00",
-  "link": ""
- },
- "RMQ|KIX|2026-12-25|2026-12-28": {
-  "o": "RMQ",
-  "d": "KIX",
-  "dep": "2026-12-25",
-  "ret": "2026-12-28",
-  "price": null,
-  "airline": "",
-  "typical": null,
-  "level": null,
-  "t": "2026-12-18T12:00:57.026822+08:00",
-  "link": ""
- },
- "RMQ|OKA|2026-12-25|2026-12-28": {
-  "o": "RMQ",
-  "d": "OKA",
-  "dep": "2026-12-25",
-  "ret": "2026-12-28",
-  "price": 15231,
-  "airline": "星宇航空",
-  "typical": [
-   10500,
-   19000
-  ],
-  "level": "typical",
-  "t": "2026-12-18T12:01:00.569949+08:00",
-  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI2LTEyLTI1KABqBwgBEgNSTVFyBwgBEgNPS0EaIBIKMjAyNi0xMi0yOCgAagcIARIDT0tBcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
- },
- "RMQ|ICN|2026-12-25|2026-12-28": {
-  "o": "RMQ",
-  "d": "ICN",
-  "dep": "2026-12-25",
-  "ret": "2026-12-28",
-  "price": 8542,
-  "airline": "真航空",
-  "typical": [
-   6900,
-   11500
-  ],
-  "level": "typical",
-  "t": "2026-12-18T12:01:02.794203+08:00",
-  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI2LTEyLTI1KABqBwgBEgNSTVFyBwgBEgNJQ04aIBIKMjAyNi0xMi0yOCgAagcIARIDSUNOcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
- },
  "RMQ|HKG|2027-01-01|2027-01-04": {
   "o": "RMQ",
   "d": "HKG",
@@ -327,6 +243,42 @@
   "typical": null,
   "level": null,
   "t": "2026-12-24T19:03:51.611155+08:00",
+  "link": ""
+ },
+ "RMQ|SGN|2027-01-15|2027-01-18": {
+  "o": "RMQ",
+  "d": "SGN",
+  "dep": "2027-01-15",
+  "ret": "2027-01-18",
+  "price": 6439,
+  "airline": "越捷航空",
+  "typical": null,
+  "level": null,
+  "t": "2026-12-25T19:14:39.684756+08:00",
+  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI3LTAxLTE1KABqBwgBEgNSTVFyBwgBEgNTR04aIBIKMjAyNy0wMS0xOCgAagcIARIDU0dOcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
+ },
+ "RMQ|HAN|2027-01-15|2027-01-18": {
+  "o": "RMQ",
+  "d": "HAN",
+  "dep": "2027-01-15",
+  "ret": "2027-01-18",
+  "price": 7680,
+  "airline": "越捷航空",
+  "typical": null,
+  "level": null,
+  "t": "2026-12-25T19:14:47.458209+08:00",
+  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI3LTAxLTE1KABqBwgBEgNSTVFyBwgBEgNIQU4aIBIKMjAyNy0wMS0xOCgAagcIARIDSEFOcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
+ },
+ "RMQ|DAD|2027-01-15|2027-01-18": {
+  "o": "RMQ",
+  "d": "DAD",
+  "dep": "2027-01-15",
+  "ret": "2027-01-18",
+  "price": null,
+  "airline": "",
+  "typical": null,
+  "level": null,
+  "t": "2026-12-25T19:14:55.192610+08:00",
   "link": ""
  }
 }
