@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:48:33.572800+08:00",
+ "updated": "2026-12-28T20:39:07.832856+08:00",
  "demo": false,
  "routes": 28,
  "origins": {
@@ -35,8 +35,8 @@
    "heatSurv": 0,
    "heatLabel": "很熱",
    "firstSeen": "2026-12-19T12:00:02.509809+08:00",
-   "aliveH": 198.8,
-   "avgLifeH": 61.0
+   "aliveH": 224.7,
+   "avgLifeH": 66.4
   },
   {
    "origin": "RMQ",
@@ -51,21 +51,50 @@
    "airline": "IT",
    "link": "https://www.aviasales.com/search/RMQ0401OKA07011?t=IT17990466001799055600000090RMQOKA17993559001799357700000090OKARMQ_7a8fc6087d212108b60f3e4ffe64b161_15658&search_date=23122026&expected_price_uuid=01a2a105-ff20-8030-2e94-d64366d51920&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fsjkCAW9e8vAzPuWdArdJg&expected_price_source=share&expected_price_currency=twd&expected_price=6263",
    "src": "tp",
-   "usualLow": 8782,
+   "usualLow": 8786,
    "usualRange": [
     8500,
-    17500
+    17400
    ],
    "ratio": 0.713,
    "tier": "rare",
    "tierName": "罕見低價",
-   "heat": 76,
+   "heat": 69,
    "heatDisc": 57,
-   "heatSurv": 18,
-   "heatLabel": "超熱",
+   "heatSurv": 11,
+   "heatLabel": "很熱",
    "firstSeen": "2026-12-24T19:03:20.668252+08:00",
-   "aliveH": 71.8,
-   "avgLifeH": 66.1
+   "aliveH": 97.6,
+   "avgLifeH": 67.6
+  },
+  {
+   "origin": "KHH",
+   "originName": "高雄",
+   "dest": "NRT",
+   "city": "東京成田",
+   "country": "日本",
+   "dep": "2026-12-29",
+   "ret": "2027-01-05",
+   "nights": 7,
+   "price": 8429,
+   "airline": "FD",
+   "link": "https://www.aviasales.com/search/KHH2912NRT05011?t=IT17985321001798547400000195KHHNRT17991540001799167200000280NRTKHH_3f0e3efe3e1a8b004228b82b5b30d3d9_20902&search_date=28122026&expected_price_uuid=01a2bbdf-ed36-8030-a04e-fcb258af3ba3&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1Cc3zLpEinafgoP60wCC-w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8429",
+   "src": "tp",
+   "usualLow": 10835,
+   "usualRange": [
+    10700,
+    15200
+   ],
+   "ratio": 0.778,
+   "tier": "rare",
+   "tierName": "罕見低價",
+   "heat": 76,
+   "heatDisc": 44,
+   "heatSurv": 32,
+   "heatLabel": "超熱",
+   "firstSeen": "2026-12-28T20:39:07.832856+08:00",
+   "aliveH": 0.0,
+   "avgLifeH": 66.9
   },
   {
    "origin": "TPE",
@@ -80,21 +109,50 @@
    "airline": "BX",
    "link": "https://www.aviasales.com/search/TPE0803PUS12031?t=BX18044733001804486800000165TPEPUS18048846001804890600000160PUSTPE_185313cf25e84541d5eab99ae7c6ec77_14634&search_date=22122026&expected_price_uuid=01a29f54-0f9a-8040-a3f8-e1a5eba44322&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LpIkmuEtBhZXq3WW0pvpqg&expected_price_source=share&expected_price_currency=twd&expected_price=5864",
    "src": "tp",
-   "usualLow": 7609,
+   "usualLow": 7468,
    "usualRange": [
     7200,
-    10800
+    10700
    ],
-   "ratio": 0.771,
+   "ratio": 0.785,
    "tier": "rare",
    "tierName": "罕見低價",
-   "heat": 65,
-   "heatDisc": 46,
-   "heatSurv": 19,
-   "heatLabel": "很熱",
+   "heat": 56,
+   "heatDisc": 43,
+   "heatSurv": 13,
+   "heatLabel": "溫熱",
    "firstSeen": "2026-12-23T19:02:21.707205+08:00",
-   "aliveH": 95.8,
+   "aliveH": 121.6,
    "avgLifeH": 90.9
+  },
+  {
+   "origin": "TPE",
+   "originName": "桃園",
+   "dest": "PVG",
+   "city": "上海浦東",
+   "country": "中國大陸",
+   "dep": "2027-01-13",
+   "ret": "2027-01-15",
+   "nights": 2,
+   "price": 6577,
+   "airline": "MU",
+   "link": "https://www.aviasales.com/search/TPE1301PVG15011?t=9C17998656001799871900000105TPEPVG18000015001800009000000125PVGTPE_ffa15e7fa9ba8dde7545e1ce232a8e22_16345&search_date=28122026&expected_price_uuid=01a2bb68-6202-8040-a0e5-9523146ed373&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xy3dNLaC79k8Z1LEQw9Tsw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6577",
+   "src": "tp",
+   "usualLow": 8305,
+   "usualRange": [
+    8200,
+    11100
+   ],
+   "ratio": 0.792,
+   "tier": "rare",
+   "tierName": "罕見低價",
+   "heat": 74,
+   "heatDisc": 42,
+   "heatSurv": 32,
+   "heatLabel": "很熱",
+   "firstSeen": "2026-12-28T20:39:07.832856+08:00",
+   "aliveH": 0.0,
+   "avgLifeH": 59.7
   },
   {
    "origin": "TPE",
@@ -109,21 +167,21 @@
    "airline": "MU",
    "link": "https://www.aviasales.com/search/TPE0601PVG10011?t=9C17992608001799267100000105TPEPVG17995695001799577000000125PVGTPE_bb4fc24ab4f204ad6c29f90b66356482_16931&search_date=27122026&expected_price_uuid=01a2b5de-eed5-8031-6a74-3731cb0e0cc2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8ImqtoN1KofkMGDXfLgS4g&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6833",
    "src": "tp",
-   "usualLow": 8331,
+   "usualLow": 8305,
    "usualRange": [
     8200,
     11100
    ],
-   "ratio": 0.82,
+   "ratio": 0.823,
    "tier": "very",
    "tierName": "很低",
-   "heat": 68,
-   "heatDisc": 36,
-   "heatSurv": 32,
+   "heat": 67,
+   "heatDisc": 35,
+   "heatSurv": 31,
    "heatLabel": "很熱",
    "firstSeen": "2026-12-27T18:48:33.572800+08:00",
-   "aliveH": 0.0,
-   "avgLifeH": 65.7
+   "aliveH": 25.8,
+   "avgLifeH": 59.7
   },
   {
    "origin": "TPE",
@@ -138,50 +196,21 @@
    "airline": "7C",
    "link": "https://www.aviasales.com/search/TPE0901PUS15011?t=7C17994630001799475000000140TPEPUS18000504001800057000000170PUSTPE_e16a62c4dc57a927637818d7e0c5c711_15541&search_date=25122026&expected_price_uuid=01a2ae8d-05cf-8031-2e21-9d7ca39faf27&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=EYVVrtWgSzV6jQY_-Sq18g&expected_price_source=share&expected_price_currency=twd&expected_price=6254",
    "src": "tp",
-   "usualLow": 7609,
+   "usualLow": 7468,
    "usualRange": [
     7200,
-    10800
+    10700
    ],
-   "ratio": 0.822,
+   "ratio": 0.837,
    "tier": "very",
    "tierName": "很低",
-   "heat": 68,
-   "heatDisc": 36,
-   "heatSurv": 32,
+   "heat": 62,
+   "heatDisc": 33,
+   "heatSurv": 29,
    "heatLabel": "很熱",
    "firstSeen": "2026-12-26T18:43:03.757087+08:00",
-   "aliveH": 24.1,
+   "aliveH": 49.9,
    "avgLifeH": 90.9
-  },
-  {
-   "origin": "TPE",
-   "originName": "桃園",
-   "dest": "MNL",
-   "city": "馬尼拉",
-   "country": "菲律賓",
-   "dep": "2027-02-19",
-   "ret": "2027-02-23",
-   "nights": 4,
-   "price": 3894,
-   "airline": "Z2",
-   "link": "https://www.aviasales.com/search/TPE1902MNL23021?t=Z218030003001803008400000135TPEMNL18034194001803427200000130MNLTPE_668c30320ac7046f6fc547ae35f0040f_9767&search_date=24122026&expected_price_uuid=01a2a612-76bf-8040-68ba-06ab0ace4505&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=It_9AVTc_1mEnRbdDx7w5w&expected_price_source=share&expected_price_currency=twd&expected_price=3894",
-   "src": "tp",
-   "usualLow": 4660,
-   "usualRange": [
-    4400,
-    7200
-   ],
-   "ratio": 0.836,
-   "tier": "very",
-   "tierName": "很低",
-   "heat": 34,
-   "heatDisc": 33,
-   "heatSurv": 1,
-   "heatLabel": "還好",
-   "firstSeen": "2026-12-25T19:14:26.062705+08:00",
-   "aliveH": 47.6,
-   "avgLifeH": 24.2
   },
   {
    "origin": "TPE",
@@ -199,18 +228,18 @@
    "usualLow": 9270,
    "usualRange": [
     9100,
-    14300
+    14000
    ],
    "ratio": 0.839,
    "tier": "very",
    "tierName": "很低",
-   "heat": 53,
+   "heat": 47,
    "heatDisc": 32,
-   "heatSurv": 21,
+   "heatSurv": 15,
    "heatLabel": "溫熱",
    "firstSeen": "2026-12-25T19:14:26.062705+08:00",
-   "aliveH": 47.6,
-   "avgLifeH": 50.3
+   "aliveH": 73.4,
+   "avgLifeH": 57.9
   },
   {
    "origin": "TPE",
@@ -238,8 +267,37 @@
    "heatSurv": 0,
    "heatLabel": "還好",
    "firstSeen": "2026-12-22T18:54:12.786000+08:00",
-   "aliveH": 119.9,
+   "aliveH": 145.7,
    "avgLifeH": 55.0
+  },
+  {
+   "origin": "TPE",
+   "originName": "桃園",
+   "dest": "MNL",
+   "city": "馬尼拉",
+   "country": "菲律賓",
+   "dep": "2027-02-19",
+   "ret": "2027-02-23",
+   "nights": 4,
+   "price": 3894,
+   "airline": "Z2",
+   "link": "https://www.aviasales.com/search/TPE1902MNL23021?t=Z218030003001803008400000135TPEMNL18034194001803427200000130MNLTPE_668c30320ac7046f6fc547ae35f0040f_9767&search_date=24122026&expected_price_uuid=01a2a612-76bf-8040-68ba-06ab0ace4505&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=It_9AVTc_1mEnRbdDx7w5w&expected_price_source=share&expected_price_currency=twd&expected_price=3894",
+   "src": "tp",
+   "usualLow": 4629,
+   "usualRange": [
+    4400,
+    7200
+   ],
+   "ratio": 0.841,
+   "tier": "very",
+   "tierName": "很低",
+   "heat": 47,
+   "heatDisc": 32,
+   "heatSurv": 16,
+   "heatLabel": "溫熱",
+   "firstSeen": "2026-12-25T19:14:26.062705+08:00",
+   "aliveH": 73.4,
+   "avgLifeH": 60.0
   },
   {
    "origin": "KHH",
@@ -254,21 +312,21 @@
    "airline": "FD",
    "link": "https://www.aviasales.com/search/KHH3112NRT07011?t=IT17987043001798720200000205KHHNRT17993268001799340000000280NRTKHH_70b92974936c8c3e7203b1af6e8680be_22951&search_date=24122026&expected_price_uuid=01a2a702-696d-8030-21e5-91ac484d6d6c&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8b98ltSHhISlU0LR_fjyQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9141",
    "src": "tp",
-   "usualLow": 10864,
+   "usualLow": 10835,
    "usualRange": [
     10700,
-    15300
+    15200
    ],
-   "ratio": 0.841,
+   "ratio": 0.844,
    "tier": "very",
    "tierName": "很低",
-   "heat": 56,
-   "heatDisc": 32,
-   "heatSurv": 24,
+   "heat": 49,
+   "heatDisc": 31,
+   "heatSurv": 18,
    "heatLabel": "溫熱",
    "firstSeen": "2026-12-25T19:14:26.062705+08:00",
-   "aliveH": 47.6,
-   "avgLifeH": 59.7
+   "aliveH": 73.4,
+   "avgLifeH": 66.9
   },
   {
    "origin": "KHH",
@@ -283,50 +341,21 @@
    "airline": "FD",
    "link": "https://www.aviasales.com/search/KHH3012NRT06011?t=GK17986185001798633800000195KHHNRT17992275001799240400000275NRTKHH_c108b9697d576bb97703b4875e6e9610_22914&search_date=23122026&expected_price_uuid=01a2a1de-7ef2-8030-e28d-ed8bf1035ad6&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gySDWuLmJVrZW3dPbsquMA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9166",
    "src": "tp",
-   "usualLow": 10864,
+   "usualLow": 10835,
    "usualRange": [
     10700,
-    15300
+    15200
    ],
-   "ratio": 0.844,
+   "ratio": 0.846,
    "tier": "very",
    "tierName": "很低",
-   "heat": 47,
+   "heat": 42,
    "heatDisc": 31,
-   "heatSurv": 16,
+   "heatSurv": 11,
    "heatLabel": "溫熱",
    "firstSeen": "2026-12-24T19:03:20.668252+08:00",
-   "aliveH": 71.8,
-   "avgLifeH": 59.7
-  },
-  {
-   "origin": "KHH",
-   "originName": "高雄",
-   "dest": "NRT",
-   "city": "東京成田",
-   "country": "日本",
-   "dep": "2026-12-29",
-   "ret": "2027-01-05",
-   "nights": 7,
-   "price": 9215,
-   "airline": "FD",
-   "link": "https://www.aviasales.com/search/KHH2912NRT05011?t=GK17985321001798547400000195KHHNRT17991411001799154000000275NRTKHH_72dc0923e4fc69ae3abb7dcdf6c32dda_22940&search_date=22122026&expected_price_uuid=01a29e7a-9474-8031-6fcd-ace5d70ab223&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gySDWuLmJVrZW3dPbsquMA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9215",
-   "src": "tp",
-   "usualLow": 10864,
-   "usualRange": [
-    10700,
-    15300
-   ],
-   "ratio": 0.848,
-   "tier": "very",
-   "tierName": "很低",
-   "heat": 38,
-   "heatDisc": 30,
-   "heatSurv": 8,
-   "heatLabel": "還好",
-   "firstSeen": "2026-12-23T19:02:21.707205+08:00",
-   "aliveH": 95.8,
-   "avgLifeH": 59.7
+   "aliveH": 97.6,
+   "avgLifeH": 66.9
   },
   {
    "origin": "RMQ",
@@ -354,8 +383,8 @@
    "heatSurv": 32,
    "heatLabel": "很熱",
    "firstSeen": "2026-12-27T18:48:33.572800+08:00",
-   "aliveH": 0.0,
-   "avgLifeH": 66.1
+   "aliveH": 25.8,
+   "avgLifeH": 67.6
   },
   {
    "origin": "RMQ",
@@ -370,21 +399,21 @@
    "airline": "IT",
    "link": "https://www.aviasales.com/search/RMQ0803OKA11031?t=IT18044898001804498800000090RMQOKA18047991001804800900000090OKARMQ_87c2b46b34019ee61d9ba1a8560bc195_18781&search_date=22122026&expected_price_uuid=01a29d60-4b0f-8031-62aa-74bea24254ca&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fsjkCAW9e8vAzPuWdArdJg&expected_price_source=share&expected_price_currency=twd&expected_price=7540",
    "src": "tp",
-   "usualLow": 8782,
+   "usualLow": 8786,
    "usualRange": [
     8500,
-    17500
+    17400
    ],
-   "ratio": 0.859,
+   "ratio": 0.858,
    "tier": "low",
    "tierName": "低價",
-   "heat": 39,
+   "heat": 32,
    "heatDisc": 28,
-   "heatSurv": 11,
+   "heatSurv": 4,
    "heatLabel": "還好",
    "firstSeen": "2026-12-23T19:02:21.707205+08:00",
-   "aliveH": 95.8,
-   "avgLifeH": 66.1
+   "aliveH": 121.6,
+   "avgLifeH": 67.6
   },
   {
    "origin": "TPE",
@@ -407,12 +436,12 @@
    "ratio": 0.863,
    "tier": "low",
    "tierName": "低價",
-   "heat": 44,
+   "heat": 36,
    "heatDisc": 27,
-   "heatSurv": 17,
-   "heatLabel": "溫熱",
+   "heatSurv": 9,
+   "heatLabel": "還好",
    "firstSeen": "2026-12-24T19:03:20.668252+08:00",
-   "aliveH": 71.8,
+   "aliveH": 97.6,
    "avgLifeH": 62.1
   },
   {
@@ -428,21 +457,21 @@
    "airline": "IT",
    "link": "https://www.aviasales.com/search/RMQ1801OKA21011?t=IT18002562001800265200000090RMQOKA18005655001800567300000090OKARMQ_994b179b90dd3096e94f526b3392fe3f_18808&search_date=26122026&expected_price_uuid=01a2b0a4-a060-8030-245e-b575544c3c33&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fsjkCAW9e8vAzPuWdArdJg&expected_price_source=share&expected_price_currency=twd&expected_price=7587",
    "src": "tp",
-   "usualLow": 8782,
+   "usualLow": 8786,
    "usualRange": [
     8500,
-    17500
+    17400
    ],
    "ratio": 0.864,
    "tier": "low",
    "tierName": "低價",
-   "heat": 59,
+   "heat": 53,
    "heatDisc": 27,
-   "heatSurv": 32,
-   "heatLabel": "很熱",
+   "heatSurv": 25,
+   "heatLabel": "溫熱",
    "firstSeen": "2026-12-26T18:43:03.757087+08:00",
-   "aliveH": 24.1,
-   "avgLifeH": 66.1
+   "aliveH": 49.9,
+   "avgLifeH": 67.6
   },
   {
    "origin": "TPE",
@@ -470,8 +499,8 @@
    "heatSurv": 0,
    "heatLabel": "還好",
    "firstSeen": "2026-12-23T19:02:21.707205+08:00",
-   "aliveH": 95.8,
-   "avgLifeH": 42.1
+   "aliveH": 121.6,
+   "avgLifeH": 59.8
   },
   {
    "origin": "TPE",
@@ -494,13 +523,71 @@
    "ratio": 0.865,
    "tier": "low",
    "tierName": "低價",
-   "heat": 32,
+   "heat": 27,
    "heatDisc": 27,
-   "heatSurv": 5,
+   "heatSurv": 0,
    "heatLabel": "還好",
    "firstSeen": "2026-12-23T19:02:21.707205+08:00",
-   "aliveH": 95.8,
+   "aliveH": 121.6,
    "avgLifeH": 55.0
+  },
+  {
+   "origin": "RMQ",
+   "originName": "台中",
+   "dest": "OKA",
+   "city": "沖繩",
+   "country": "日本",
+   "dep": "2026-12-29",
+   "ret": "2027-01-05",
+   "nights": 7,
+   "price": 7639,
+   "airline": "JX",
+   "link": "https://www.aviasales.com/search/RMQ2912OKA05011?t=JX17985636001798572600000090RMQOKA17991831001799184900000090OKARMQ_2919b7be1049f18898d9a887220b8e56_19103&search_date=28122026&expected_price_uuid=01a2bc7d-d920-8031-62e4-dd62556c44c7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xTcm5CcUn6xtbR6u02R-_g&expected_price_source=share&expected_price_currency=twd&expected_price=7639",
+   "src": "tp",
+   "usualLow": 8786,
+   "usualRange": [
+    8500,
+    17400
+   ],
+   "ratio": 0.869,
+   "tier": "low",
+   "tierName": "低價",
+   "heat": 58,
+   "heatDisc": 26,
+   "heatSurv": 32,
+   "heatLabel": "很熱",
+   "firstSeen": "2026-12-28T20:39:07.832856+08:00",
+   "aliveH": 0.0,
+   "avgLifeH": 67.6
+  },
+  {
+   "origin": "TPE",
+   "originName": "桃園",
+   "dest": "PUS",
+   "city": "釜山",
+   "country": "韓國",
+   "dep": "2027-02-14",
+   "ret": "2027-02-19",
+   "nights": 5,
+   "price": 6496,
+   "airline": "7C",
+   "link": "https://www.aviasales.com/search/TPE1402PUS19021?t=7C18025734001802585400000140TPEPUS18030744001803081000000170PUSTPE_1b0426ebc511554b40c5bf55c4709e95_16097&search_date=27122026&expected_price_uuid=01a2b829-d0c3-8040-6652-a346be61fee6&static_fare_key=TY%7CP0%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=8Ec-6G5AmYyrQQ96XDGtxw&expected_price_source=share&expected_price_currency=twd&expected_price=6496",
+   "src": "tp",
+   "usualLow": 7468,
+   "usualRange": [
+    7200,
+    10700
+   ],
+   "ratio": 0.87,
+   "tier": "low",
+   "tierName": "低價",
+   "heat": 58,
+   "heatDisc": 26,
+   "heatSurv": 32,
+   "heatLabel": "很熱",
+   "firstSeen": "2026-12-28T20:39:07.832856+08:00",
+   "aliveH": 0.0,
+   "avgLifeH": 90.9
   },
   {
    "origin": "KHH",
@@ -515,50 +602,50 @@
    "airline": "GK",
    "link": "https://www.aviasales.com/search/KHH0801NRT11011?t=IT17994210001799437200000210KHHNRT17996667001799679900000280NRTKHH_8a0891550e95ef5a887449684f5da96b_23822&search_date=24122026&expected_price_uuid=01a2a747-6529-8030-a1fc-641d8c2520e7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PcIaRSaZEas_B4J-jp5lzw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9489",
    "src": "tp",
-   "usualLow": 10864,
+   "usualLow": 10835,
    "usualRange": [
     10700,
-    15300
+    15200
    ],
-   "ratio": 0.873,
+   "ratio": 0.876,
    "tier": "low",
    "tierName": "低價",
-   "heat": 49,
+   "heat": 43,
    "heatDisc": 25,
-   "heatSurv": 24,
+   "heatSurv": 18,
    "heatLabel": "溫熱",
    "firstSeen": "2026-12-25T19:14:26.062705+08:00",
-   "aliveH": 47.6,
-   "avgLifeH": 59.7
+   "aliveH": 73.4,
+   "avgLifeH": 66.9
   },
   {
-   "origin": "KHH",
-   "originName": "高雄",
-   "dest": "NRT",
-   "city": "東京成田",
+   "origin": "RMQ",
+   "originName": "台中",
+   "dest": "OKA",
+   "city": "沖繩",
    "country": "日本",
-   "dep": "2027-01-02",
+   "dep": "2026-12-31",
    "ret": "2027-01-07",
-   "nights": 5,
-   "price": 9539,
-   "airline": "FD",
-   "link": "https://www.aviasales.com/search/KHH0201NRT07011?t=IT17988771001798893000000205KHHNRT17993268001799340000000280NRTKHH_0668ea33ccc126820002d93b290148aa_23973&search_date=21122026&expected_price_uuid=01a29793-a73f-8040-ad3f-60190e96e50e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VAGtnspd28d_E0Ofo7SrsQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9539",
+   "nights": 7,
+   "price": 7726,
+   "airline": "JX",
+   "link": "https://www.aviasales.com/search/RMQ3112OKA07011?t=JX17987304001798739400000090RMQOKA17993559001799357700000090OKARMQ_8eff25b9a99c0fc5caa27b3dbe2d9462_19397&search_date=24122026&expected_price_uuid=01a2a794-4da1-8031-2dfa-a801ea0bfb7b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xWmBXvQ8y_-L7FQ9v5wq_g&expected_price_source=share&expected_price_currency=twd&expected_price=7726",
    "src": "tp",
-   "usualLow": 10864,
+   "usualLow": 8786,
    "usualRange": [
-    10700,
-    15300
+    8500,
+    17400
    ],
-   "ratio": 0.878,
+   "ratio": 0.879,
    "tier": "low",
    "tierName": "低價",
-   "heat": 24,
+   "heat": 42,
    "heatDisc": 24,
-   "heatSurv": 0,
-   "heatLabel": "還好",
-   "firstSeen": "2026-12-22T18:54:12.786000+08:00",
-   "aliveH": 119.9,
-   "avgLifeH": 59.7
+   "heatSurv": 18,
+   "heatLabel": "溫熱",
+   "firstSeen": "2026-12-25T19:14:26.062705+08:00",
+   "aliveH": 73.4,
+   "avgLifeH": 67.6
   },
   {
    "origin": "TPE",
@@ -573,20 +660,20 @@
    "airline": "MM",
    "link": "https://www.aviasales.com/search/TPE1204KIX19041?t=MM18075537001807567200000165TPEKIX18081210001808128500000185KIXTPE_8bbcef50c0d6923326a13f922e771ec9_18519&search_date=23122026&expected_price_uuid=01a2a077-68eb-8040-69d0-8cca432d00af&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c-rMFKeW7qcedFVig09sTA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7408",
    "src": "tp",
-   "usualLow": 8428,
+   "usualLow": 8372,
    "usualRange": [
     8200,
     12100
    ],
-   "ratio": 0.879,
+   "ratio": 0.885,
    "tier": "low",
    "tierName": "低價",
-   "heat": 24,
-   "heatDisc": 24,
+   "heat": 23,
+   "heatDisc": 23,
    "heatSurv": 0,
    "heatLabel": "還好",
    "firstSeen": "2026-12-24T19:03:20.668252+08:00",
-   "aliveH": 71.8,
+   "aliveH": 97.6,
    "avgLifeH": 24.0
   },
   {
@@ -602,79 +689,21 @@
    "airline": "MM",
    "link": "https://www.aviasales.com/search/TPE1005KIX17051?t=MM18099729001809986400000165TPEKIX18105402001810547700000185KIXTPE_67f040a65bc03c540e2ca3163e34b0bf_18519&search_date=23122026&expected_price_uuid=01a2a081-e443-8040-675e-e907d78e2bf7&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=c-rMFKeW7qcedFVig09sTA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7408",
    "src": "tp",
-   "usualLow": 8428,
+   "usualLow": 8372,
    "usualRange": [
     8200,
     12100
    ],
-   "ratio": 0.879,
+   "ratio": 0.885,
    "tier": "low",
    "tierName": "低價",
-   "heat": 24,
-   "heatDisc": 24,
+   "heat": 23,
+   "heatDisc": 23,
    "heatSurv": 0,
    "heatLabel": "還好",
    "firstSeen": "2026-12-24T19:03:20.668252+08:00",
-   "aliveH": 71.8,
+   "aliveH": 97.6,
    "avgLifeH": 24.0
-  },
-  {
-   "origin": "RMQ",
-   "originName": "台中",
-   "dest": "OKA",
-   "city": "沖繩",
-   "country": "日本",
-   "dep": "2026-12-31",
-   "ret": "2027-01-07",
-   "nights": 7,
-   "price": 7726,
-   "airline": "JX",
-   "link": "https://www.aviasales.com/search/RMQ3112OKA07011?t=JX17987304001798739400000090RMQOKA17993559001799357700000090OKARMQ_8eff25b9a99c0fc5caa27b3dbe2d9462_19397&search_date=24122026&expected_price_uuid=01a2a794-4da1-8031-2dfa-a801ea0bfb7b&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xWmBXvQ8y_-L7FQ9v5wq_g&expected_price_source=share&expected_price_currency=twd&expected_price=7726",
-   "src": "tp",
-   "usualLow": 8782,
-   "usualRange": [
-    8500,
-    17500
-   ],
-   "ratio": 0.88,
-   "tier": "low",
-   "tierName": "低價",
-   "heat": 50,
-   "heatDisc": 24,
-   "heatSurv": 26,
-   "heatLabel": "溫熱",
-   "firstSeen": "2026-12-25T19:14:26.062705+08:00",
-   "aliveH": 47.6,
-   "avgLifeH": 66.1
-  },
-  {
-   "origin": "KHH",
-   "originName": "高雄",
-   "dest": "NRT",
-   "city": "東京成田",
-   "country": "日本",
-   "dep": "2026-12-29",
-   "ret": "2027-01-01",
-   "nights": 3,
-   "price": 9688,
-   "airline": "FD",
-   "link": "https://www.aviasales.com/search/KHH2912NRT01011?t=FD17985321001798547400000195KHHNRT17988102001798822800000270NRTKHH_3f463c75a750f9df15267e11d58110cf_24217&search_date=22122026&expected_price_uuid=01a29ddf-8a22-8031-64d2-e145ddbec1cb&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mZl_Jzv0C9CzIJ-ONO4Ujw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9688",
-   "src": "tp",
-   "usualLow": 10864,
-   "usualRange": [
-    10700,
-    15300
-   ],
-   "ratio": 0.892,
-   "tier": "low",
-   "tierName": "低價",
-   "heat": 30,
-   "heatDisc": 22,
-   "heatSurv": 8,
-   "heatLabel": "還好",
-   "firstSeen": "2026-12-23T19:02:21.707205+08:00",
-   "aliveH": 95.8,
-   "avgLifeH": 59.7
   },
   {
    "origin": "KHH",
@@ -689,50 +718,21 @@
    "airline": "GK",
    "link": "https://www.aviasales.com/search/KHH0201NRT09011?t=IT17988984001798914600000210KHHNRT17994939001799507100000280NRTKHH_de49baaaa315c5e0a5c5b1ebb5ad2fd9_24033&search_date=26122026&expected_price_uuid=01a2b148-7e65-8031-21c4-f61ba5849d8a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sAwRoqznB1XKsHwhzz6kgg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9695",
    "src": "tp",
-   "usualLow": 10864,
+   "usualLow": 10835,
    "usualRange": [
     10700,
-    15300
+    15200
    ],
-   "ratio": 0.892,
-   "tier": "low",
-   "tierName": "低價",
-   "heat": 53,
-   "heatDisc": 22,
-   "heatSurv": 32,
-   "heatLabel": "溫熱",
-   "firstSeen": "2026-12-26T18:43:03.757087+08:00",
-   "aliveH": 24.1,
-   "avgLifeH": 59.7
-  },
-  {
-   "origin": "KHH",
-   "originName": "高雄",
-   "dest": "NRT",
-   "city": "東京成田",
-   "country": "日本",
-   "dep": "2027-01-08",
-   "ret": "2027-01-13",
-   "nights": 5,
-   "price": 9697,
-   "airline": "GK",
-   "link": "https://www.aviasales.com/search/KHH0801NRT13011?t=IT17994210001799437200000210KHHNRT17998395001799852700000280NRTKHH_f35cf78008d96b8da8181504aa03feff_24096&search_date=24122026&expected_price_uuid=01a2a7f8-8d08-8030-e925-5bbb03edd45a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N-4nLgehJIg8pO6da7OpMQ&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9697",
-   "src": "tp",
-   "usualLow": 10864,
-   "usualRange": [
-    10700,
-    15300
-   ],
-   "ratio": 0.893,
+   "ratio": 0.895,
    "tier": "low",
    "tierName": "低價",
    "heat": 46,
    "heatDisc": 21,
-   "heatSurv": 24,
+   "heatSurv": 25,
    "heatLabel": "溫熱",
-   "firstSeen": "2026-12-25T19:14:26.062705+08:00",
-   "aliveH": 47.6,
-   "avgLifeH": 59.7
+   "firstSeen": "2026-12-26T18:43:03.757087+08:00",
+   "aliveH": 49.9,
+   "avgLifeH": 66.9
   },
   {
    "origin": "TPE",
@@ -755,13 +755,13 @@
    "ratio": 0.9,
    "tier": "low",
    "tierName": "低價",
-   "heat": 52,
+   "heat": 51,
    "heatDisc": 20,
-   "heatSurv": 32,
+   "heatSurv": 31,
    "heatLabel": "溫熱",
    "firstSeen": "2026-12-27T18:48:33.572800+08:00",
-   "aliveH": 0.0,
-   "avgLifeH": 42.1
+   "aliveH": 25.8,
+   "avgLifeH": 59.8
   },
   {
    "origin": "TPE",
@@ -784,12 +784,12 @@
    "ratio": 0.9,
    "tier": "low",
    "tierName": "低價",
-   "heat": 25,
+   "heat": 20,
    "heatDisc": 20,
-   "heatSurv": 5,
+   "heatSurv": 0,
    "heatLabel": "還好",
    "firstSeen": "2026-12-23T19:02:21.707205+08:00",
-   "aliveH": 95.8,
+   "aliveH": 121.6,
    "avgLifeH": 55.0
   },
   {
@@ -813,13 +813,13 @@
    "ratio": 0.925,
    "tier": "fair",
    "tierName": "低於行情",
-   "heat": 32,
+   "heat": 26,
    "heatDisc": 15,
-   "heatSurv": 16,
+   "heatSurv": 11,
    "heatLabel": "還好",
    "firstSeen": "2026-12-24T19:03:20.668252+08:00",
-   "aliveH": 71.8,
-   "avgLifeH": 61.0
+   "aliveH": 97.6,
+   "avgLifeH": 66.4
   },
   {
    "origin": "RMQ",
@@ -842,13 +842,13 @@
    "ratio": 0.949,
    "tier": "fair",
    "tierName": "低於行情",
-   "heat": 19,
+   "heat": 14,
    "heatDisc": 10,
-   "heatSurv": 9,
+   "heatSurv": 3,
    "heatLabel": "還好",
    "firstSeen": "2026-12-23T19:02:21.707205+08:00",
-   "aliveH": 95.8,
-   "avgLifeH": 61.0
+   "aliveH": 121.6,
+   "avgLifeH": 66.4
   },
   {
    "origin": "RMQ",
@@ -876,8 +876,8 @@
    "heatSurv": 32,
    "heatLabel": "還好",
    "firstSeen": "2026-12-27T18:48:33.572800+08:00",
-   "aliveH": 0.0,
-   "avgLifeH": 61.0
+   "aliveH": 25.8,
+   "avgLifeH": 66.4
   }
  ]
 }
