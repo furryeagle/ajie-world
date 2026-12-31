@@ -1,40 +1,4 @@
 {
- "RMQ|BKK|2027-01-01|2027-01-04": {
-  "o": "RMQ",
-  "d": "BKK",
-  "dep": "2027-01-01",
-  "ret": "2027-01-04",
-  "price": null,
-  "airline": "",
-  "typical": null,
-  "level": null,
-  "t": "2026-12-21T19:21:14.770071+08:00",
-  "link": ""
- },
- "RMQ|SGN|2027-01-01|2027-01-04": {
-  "o": "RMQ",
-  "d": "SGN",
-  "dep": "2027-01-01",
-  "ret": "2027-01-04",
-  "price": 8608,
-  "airline": "越捷航空",
-  "typical": null,
-  "level": null,
-  "t": "2026-12-21T19:21:19.525439+08:00",
-  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI3LTAxLTAxKABqBwgBEgNSTVFyBwgBEgNTR04aIBIKMjAyNy0wMS0wNCgAagcIARIDU0dOcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
- },
- "RMQ|HAN|2027-01-01|2027-01-04": {
-  "o": "RMQ",
-  "d": "HAN",
-  "dep": "2027-01-01",
-  "ret": "2027-01-04",
-  "price": 6478,
-  "airline": "越捷航空",
-  "typical": null,
-  "level": null,
-  "t": "2026-12-21T19:21:24.151397+08:00",
-  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI3LTAxLTAxKABqBwgBEgNSTVFyBwgBEgNIQU4aIBIKMjAyNy0wMS0wNCgAagcIARIDSEFOcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
- },
  "RMQ|DAD|2027-01-01|2027-01-04": {
   "o": "RMQ",
   "d": "DAD",
@@ -393,6 +357,45 @@
   "typical": null,
   "level": null,
   "t": "2026-12-30T19:27:06.714450+08:00",
+  "link": ""
+ },
+ "RMQ|OKA|2027-01-22|2027-01-25": {
+  "o": "RMQ",
+  "d": "OKA",
+  "dep": "2027-01-22",
+  "ret": "2027-01-25",
+  "price": 14942,
+  "airline": "台灣虎航",
+  "typical": [
+   9900,
+   22500
+  ],
+  "level": "typical",
+  "t": "2026-12-31T19:44:19.544386+08:00",
+  "link": "https://www.google.com/travel/flights?hl=zh-tw&gl=tw&curr=TWD&tfs=CBwQAhogEgoyMDI3LTAxLTIyKABqBwgBEgNSTVFyBwgBEgNPS0EaIBIKMjAyNy0wMS0yNSgAagcIARIDT0tBcgcIARIDUk1RQAFIAXABmAEB&tfu=EgIIAQ"
+ },
+ "RMQ|ICN|2027-01-22|2027-01-25": {
+  "o": "RMQ",
+  "d": "ICN",
+  "dep": "2027-01-22",
+  "ret": "2027-01-25",
+  "price": null,
+  "airline": "",
+  "typical": null,
+  "level": null,
+  "t": "2026-12-31T19:44:26.790367+08:00",
+  "link": ""
+ },
+ "RMQ|BKK|2027-01-22|2027-01-25": {
+  "o": "RMQ",
+  "d": "BKK",
+  "dep": "2027-01-22",
+  "ret": "2027-01-25",
+  "price": null,
+  "airline": "",
+  "typical": null,
+  "level": null,
+  "t": "2026-12-31T19:44:27.850790+08:00",
   "link": ""
  }
 }
